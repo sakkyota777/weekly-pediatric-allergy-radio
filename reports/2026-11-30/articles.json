@@ -1,0 +1,64 @@
+{
+ "date": "2026-11-30",
+ "query": "(children OR pediatric) AND (asthma OR food allergy OR atopic dermatitis)",
+ "search_window_edat": "2026/11/23-2026/11/30",
+ "hits_7days": 115,
+ "hits_high_evidence": 33,
+ "articles": [
+  {
+   "pmid": "43103531",
+   "title": "Efficacy and Safety of Low-Dose Oral Immunotherapy and Sublingual Immunotherapy for Immediate-Type Food Allergy: A Systematic Review and Meta-Analysis",
+   "journal": "The Journal of Allergy and Clinical Immunology: In Practice",
+   "date": "2026-11-27",
+   "type": "システマティックレビュー・メタ解析（PRISMA 2020、GRADE）",
+   "doi": "10.1016/j.jaip.2026.11.015",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103531/",
+   "one_line": "累積反応閾値以下で行う低用量OIT・SLITの有効性と安全性を10研究で統合した。除去と比べ脱感作は増える一方、エビデンスの確実性は低〜非常に低い。",
+   "take_home": [
+    "10研究（RCT 3、非ランダム化比較2、観察5）を統合。エビデンスの確実性は低〜非常に低い。",
+    "低用量OITは除去と比べ、脱感作・持続的無反応（SU）の割合が高かった。",
+    "低用量でも有害事象は14〜100%、アナフィラキシーやアドレナリン使用もあり、安全とは言い切れない。"
+   ]
+  },
+  {
+   "pmid": "43103598",
+   "title": "Associations of Early-Life Allergen Exposure and Sensitization with Childhood Wheeze and Asthma in Urban Children",
+   "journal": "The Journal of Allergy and Clinical Immunology",
+   "date": "2026-11-27",
+   "type": "前向き出生コホート（URECA）の縦断解析",
+   "doi": "10.1016/j.jaci.2026.11.010",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103598/",
+   "one_line": "米国都市部の高リスク児509人で、生後3年間の寝室ほこり中アレルゲン曝露と、感作・喘鳴・喘息（16歳まで）の関係を追跡した。",
+   "take_home": [
+    "3歳時の感作は、小児期を通じた喘息・喘鳴と関連していた。",
+    "ダニ・ゴキブリ・マウスへの早期曝露は感作と関連したが、喘息とは無関連か逆相関（ネコ・ゴキブリ・マウス）だった。",
+    "高リスク都市部児で、早期の室内アレルゲン回避は喘息の一次予防になりにくい可能性（観察研究）。"
+   ]
+  },
+  {
+   "pmid": "43096771",
+   "title": "Expert Consensus on Pediatric and Primary Care Practitioner Management of Atopic Dermatitis in Children",
+   "journal": "Pediatric Dermatology",
+   "date": "2026-11-26",
+   "type": "専門家コンセンサス（文献レビュー＋修正デルファイ法）",
+   "doi": "10.1111/pde.70378",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096771/",
+   "one_line": "小児科医・プライマリケア医向けに、小児アトピー性皮膚炎の診療で押さえるべき10の推奨を皮膚科・アレルギー専門家が全会一致で採択した。",
+   "take_home": [
+    "22文献をもとに10の推奨を全会一致で採択（推奨度A 5、B 2、C 3）。",
+    "重症度評価とQoL（睡眠・学校・家族）への影響の評価をルーチンに。",
+    "外用ステロイド・非ステロイド外用薬の適正使用と十分な試行期間、全身療法が必要な児の見極めと紹介のタイミングが鍵。"
+   ]
+  }
+ ],
+ "not_selected_this_week": [
+  {"pmid": "43077225", "reason": "PreventADALLの性別・フィラグリン相互作用解析（RCT副次解析）。先週PreventADALL 7年追跡を扱ったため見送り"},
+  {"pmid": "43103597", "reason": "URECA 20年の総説（JACI）。同コホートの原著を選んだため重複回避"},
+  {"pmid": "43106081", "reason": "小児喘息の鼻腔トランスクリプトーム解析（Allergy）。基礎寄りのため優先度を下げた"},
+  {"pmid": "43098549", "reason": "食物アレルギー寛解/持続のエピジェネティクス署名。基礎寄りで次回以降に候補"},
+  {"pmid": "43107317", "reason": "小児蕁麻疹とその後の喘息・鼻炎の縦断研究（WAOJ）。次回以降に候補"},
+  {"pmid": "43075028", "reason": "オメガ3補充とアトピー性皮膚炎のSR。AD枠はコンセンサスに充てた"},
+  {"pmid": "43078085", "reason": "OIT中の好酸球性食道炎の総説。OIT枠はメタ解析を優先"},
+  {"pmid": "43103536", "reason": "かゆみ対策のスクイーズ玩具（JAAD）。小規模のため見送り"}
+ ]
+}
