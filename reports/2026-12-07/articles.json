@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-07",
+ "query": "(children OR pediatric) AND (asthma OR food allergy OR atopic dermatitis)",
+ "search_window_edat": "2026/11/30-2026/12/07",
+ "hits_7days": 135,
+ "hits_high_evidence": 15,
+ "articles": [
+  {
+   "pmid": "43132434",
+   "title": "Diagnostic performance of fractional exhaled nitric oxide for asthma in children.",
+   "journal": "The European Respiratory Journal",
+   "date": "2026-12-03",
+   "type": "多施設前向きコホート（Swiss Paediatric Airway Cohort）による診断精度研究",
+   "doi": "10.1183/13993003.01653-2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43132434/",
+   "one_line": "喘息疑いで紹介された学童1979人で、呼気NO（FeNO）単独の喘息診断能はAUC 0.66と限定的。35 ppbでは特異度90%・陽性的中率88%で『確定寄り（rule-in）』に使える可能性。",
+   "take_home": [
+    "FeNO単独の識別能はAUC 0.66と低め。25 ppbで感度43%・特異度84%、35 ppbで感度31%・特異度90%。",
+    "FeNOが低くても喘息は否定できない。一方35 ppb以上は専門施設で喘息を支持する所見（陽性的中率88%）。",
+    "非感作児では診断的価値がなく、アレルギー性鼻炎合併の感作児でも性能が低下（AUC 0.59）。最近のICS使用は影響しなかった。"
+   ]
+  },
+  {
+   "pmid": "43116548",
+   "title": "Dynamics of IgE sensitisation to food and airborne allergens and atopic disease in childhood.",
+   "journal": "Pediatric Allergy and Immunology",
+   "date": "2026-12",
+   "type": "スコーピングレビュー（縦断出生コホート・集団ベース研究71件）",
+   "doi": "10.1111/pai.70585",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43116548/",
+   "one_line": "小児期のIgE感作は年齢とともに動的に変化する。乳幼児期は食物、就学前以降は吸入抗原が増え、持続感作・多重感作はアレルギー多疾患併存や呼吸器アレルギーと関連した。",
+   "take_home": [
+    "71研究を整理。乳幼児期は食物感作が主体で、卵・牛乳は早く現れて減る一方、ピーナッツは持続しやすく多様。",
+    "吸入抗原感作は就学前から増え、ダニ感作は花粉・動物より早く出やすい。",
+    "持続感作・多重感作は多疾患併存や呼吸器アレルギーと関連。ただし測定時期や閾値の不均一が大きく、個人予測への有用性は今後の課題。"
+   ]
+  },
+  {
+   "pmid": "43143169",
+   "title": "Childhood Asthma and ADHD: A Prospective Study of Bidirectional Longitudinal Associations.",
+   "journal": "The Journal of Allergy and Clinical Immunology: In Practice",
+   "date": "2026-12-05",
+   "type": "前向き出生コホート（COPSAC2010、n=700、10歳まで追跡）",
+   "doi": "10.1016/j.jaip.2026.11.026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143169/",
+   "one_line": "デンマークの出生コホート700人で喘息とADHDの双方向の関係を検討。10歳時点で喘息とADHD診断に有意な関連はなく、早期喘鳴とADHD特性の関連も社会人口学的因子の調整で弱まった。",
+   "take_home": [
+    "10歳時点で喘息とADHD診断に有意な関連はなかったが、喘息児は行動上の困難さ（SDQ総得点）がやや高かった（β=1.82）。",
+    "0〜3歳の喘息・持続性喘鳴はADHD特性と粗解析で関連（β=1.84）したが、調整後は有意でなかった（β=1.18）。",
+    "早期の神経発達の遅れは後の喘息と関連せず。共通の社会的背景が両者の関連を一部説明する可能性。"
+   ]
+  }
+ ],
+ "not_selected_this_week": [
+  {"pmid": "43132590", "reason": "MART導入後の小児喘息リアルワールド評価（Arch Dis Child）。抄録未公開で詳細不明のため見送り"},
+  {"pmid": "43142742", "reason": "経口食物負荷試験とIgE指標の後ろ向き研究。陽性19件と少なく探索的なため見送り"},
+  {"pmid": "43129677", "reason": "小児喘息の吸入手技に関する系統的レビュー更新。今週は診断・感作・併存症を優先"},
+  {"pmid": "43111830", "reason": "母親の周産期うつと子のアレルギー疾患のメタ解析。ADHD併存の論文と主題が近いため見送り"},
+  {"pmid": "43120907", "reason": "小児急性重症喘息の重症度スコアの系統的レビュー。救急領域寄りのため次点"},
+  {"pmid": "43112972", "reason": "小児喘息の運動・呼吸トレーニングのネットワークメタ解析。呼吸法の類似メタ解析（43121605）と合わせ次点"},
+  {"pmid": "43142454", "reason": "思春期アナフィラキシーと血清トリプターゼ。次点"}
+ ]
+}
