@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-14",
+ "query": "(children OR pediatric) AND (asthma OR food allergy OR atopic dermatitis)",
+ "search_window_edat": "2026/12/07-2026/12/14",
+ "hits_7days": 101,
+ "hits_high_evidence": 20,
+ "articles": [
+  {
+   "pmid": "43166977",
+   "title": "2026 Global Initiative for Asthma (GINA) Strategy Report: Executive Summary and Key Changes. From Population Evidence to Personalized Asthma Care.",
+   "journal": "The Journal of Allergy and Clinical Immunology: In Practice",
+   "date": "2026-12",
+   "type": "ガイドライン要約（GINA 2026 エグゼクティブサマリー）",
+   "doi": "10.1016/j.jaip.2026.10.021",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43166977/",
+   "one_line": "GINA 2026 の要点と主な変更点。全年齢でICS含有治療を基本とし、SABA単独治療は推奨しない。抗炎症リリーバー（AIR）の選択肢を成人・小児で拡大し、重症喘息・急性増悪の管理を大きく改訂。",
+   "take_home": [
+    "成人・青年・小児、そしてほとんどの未就学児の喘息で、ICS（吸入ステロイド）を含む治療が強く推奨される。SABA単独治療は推奨されない。",
+    "2026年の主な変更は、成人と小児での抗炎症リリーバー（AIR）の選択肢拡大、重症喘息と生物学的製剤選択の改訂、急性増悪管理の大幅な更新。",
+    "Assess-Adjust-Review のサイクルで、症状コントロールと将来リスク（重い増悪・呼吸機能低下・治療の害）の両方を評価し、共同意思決定で個別化する。"
+   ]
+  },
+  {
+   "pmid": "43147336",
+   "title": "Timing and trends in cow's milk formula introduction and cow's milk allergy risk in infants and children: a systematic review and qualitative analysis.",
+   "journal": "European Journal of Pediatrics",
+   "date": "2026-12-07",
+   "type": "システマティックレビュー（質的統合、PRISMA、PROSPERO登録）",
+   "doi": "10.1007/s00431-026-07619-6",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43147336/",
+   "one_line": "人工乳（牛乳ベース）の開始時期と牛乳アレルギーの関係を23研究で整理。『いつ始めるか』に加えて『一時的か・継続的か』というパターンが重要である可能性を示した。",
+   "take_home": [
+    "23研究（RCT 3、観察研究 20）を統合。リスク上昇12研究、低下10研究、差なし1研究と結果は割れている。",
+    "生後早期の一時的・中断された人工乳曝露はリスク上昇、早期からの継続的な曝露はリスク低下と関連する傾向。生後72時間が重要な窓の可能性。",
+    "確実性はRCTで中等度、観察研究の多くで非常に低い。人工乳は母乳の代わりにすべきではない、と著者は強調している。"
+   ]
+  },
+  {
+   "pmid": "43169491",
+   "title": "Associations of prenatal antibiotic exposure and intrapartum antibiotic prophylaxis with atopic dermatitis in offspring: a systematic review and meta-analysis.",
+   "journal": "Frontiers in Immunology",
+   "date": "2026-11-26",
+   "type": "システマティックレビュー・メタ解析（PROSPERO登録、GRADE）",
+   "doi": "10.3389/fimmu.2026.2005474",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43169491/",
+   "one_line": "妊娠中の抗菌薬曝露と分娩時の抗菌薬予防投与（IAP）が、子どものアトピー性皮膚炎・湿疹と関連するかを23研究（メタ解析16）で検討した。",
+   "take_home": [
+    "妊娠中の抗菌薬曝露は、子どものアトピー性皮膚炎・湿疹のわずかなリスク上昇と関連（統合RR 1.14、95%CI 1.05〜1.24）。",
+    "分娩時の抗菌薬予防投与（IAP）との関連は結論が出なかった（RR 1.38、95%CI 0.65〜2.93）。",
+    "異質性・交絡が大きく、エビデンスの確実性は非常に低い。因果は示しておらず、必要な抗菌薬を控える根拠にはならない。"
+   ]
+  }
+ ],
+ "not_selected_this_week": [
+  {"pmid": "43162116", "reason": "GINA 2026 要約の Respirology 版（同内容の同時掲載）。JACI In Practice 版を採用"},
+  {"pmid": "43175066", "reason": "経口免疫寛容と早期食物導入のナラティブレビュー（Nutrients）。牛乳枠はSRを優先"},
+  {"pmid": "43166975", "reason": "食物アレルギー・アナフィラキシーの共同意思決定とQoLの総説（JACI In Practice）。次回以降に候補"},
+  {"pmid": "43166973", "reason": "喘息の共同意思決定とQoLの総説。GINA枠と重複するため見送り"},
+  {"pmid": "43149401", "reason": "早期ウイルス感染後の気道上皮メモリーの総説。基礎寄りのため優先度を下げた"},
+  {"pmid": "43180845", "reason": "ウイルス誘発喘息増悪の炎症時計（ナラティブレビュー）。仮説的で基礎寄り"},
+  {"pmid": "43152375", "reason": "肥満とT2-low喘息エンドタイプの総説（JCI Insight）。基礎寄り"},
+  {"pmid": "43157100", "reason": "小児喘息増悪の決定因子のナラティブレビュー。GINA枠と重複"},
+  {"pmid": "43161282", "reason": "小児喘息のプライマリケア介入ラピッドレビュー。次回以降に候補"},
+  {"pmid": "43163040", "reason": "音楽介入と喘息のメタ解析。確実性非常に低く小児特化でない"},
+  {"pmid": "43175187", "reason": "予防接種後の蕁麻疹の総説。テーマ外のため見送り"},
+  {"pmid": "43165129", "reason": "嚢胞性線維症のトブラマイシン薬物動態。アレルギー領域外"}
+ ]
+}
