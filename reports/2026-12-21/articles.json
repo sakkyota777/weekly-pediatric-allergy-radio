@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-21",
+  "query": "(children OR pediatric) AND (asthma OR food allergy OR atopic dermatitis)",
+  "search_window_edat": "2026/12/14-2026/12/21",
+  "hits_7days": 132,
+  "hits_high_evidence": 25,
+  "articles": [
+    {
+      "pmid": "43181532",
+      "title": "Spacer/valved holding chamber design for bronchodilator delivery in children with asthma or wheezing: a systematic review and meta-analysis.",
+      "journal": "European Journal of Pediatrics",
+      "date": "2026-12-14",
+      "type": "システマティックレビュー・メタ解析（RCT 14件、PROSPERO登録）",
+      "doi": "10.1007/s00431-026-07716-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181532/",
+      "one_line": "小児の喘息・喘鳴で気管支拡張薬を pMDI＋スペーサーで吸入するとき、スペーサーや弁付き吸入補助具の『設計』で短期の効果が変わるかを、RCT 14件・1182人で検討した。",
+      "take_home": [
+        "手作りと市販、弁あり・なし、コーティングあり・なし、市販品同士の比較で、FEV1・ピークフロー・心拍数・呼吸数・SpO2 に一貫した差は見られなかった（FEV1%予測値の変化 MD 3.36、95%CI −0.26〜6.98）。",
+        "ただし試験数が少なく信頼区間が広い。『差がない＝同等』とは解釈しないよう著者は注意している。",
+        "生後6〜48か月の急性喘鳴を対象にした1試験では、薬剤送達量の多い市販チャンバーで呼吸困難と入院が減った。どの器具でも正しい使い方の確認が大切。"
+      ]
+    },
+    {
+      "pmid": "43182499",
+      "title": "Association of Childhood Atopic Dermatitis with Subsequent ADHD and ADHD-Related Outcomes: A Systematic Review and Meta-Analysis.",
+      "journal": "Neuropsychiatric Disease and Treatment",
+      "date": "2026",
+      "type": "システマティックレビュー・メタ解析（縦断観察研究13件、GRADE）",
+      "doi": "10.2147/NDT.S643814",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182499/",
+      "one_line": "子どものアトピー性皮膚炎が、その後の ADHD や関連アウトカムと関連するかを、縦断観察研究13件・約332万人で統合した。",
+      "take_home": [
+        "小児期のアトピー性皮膚炎は、その後の ADHD・関連アウトカムのわずかな増加と関連（統合RR 1.29、95%CI 1.17〜1.43）。診断・ICDコード確定の ADHD に限ると RR 1.34。",
+        "異質性が大きく（I² 87%）、予測区間 0.94〜1.78 は 1 をまたぐ。小規模研究ほど関連が強く、GRADE の確実性は『非常に低い』。",
+        "因果関係は示していない。かゆみや睡眠の問題、日中の様子にも目を向けるきっかけとして受け止めるのが妥当。"
+      ]
+    },
+    {
+      "pmid": "43193405",
+      "title": "Growth improvement in children 6 to 11 years old with severe atopic dermatitis treated with dupilumab irrespective of TCS use.",
+      "journal": "British Journal of Dermatology",
+      "date": "2026-12-16",
+      "type": "第3相RCT（LIBERTY AD PEDS）の事後解析・学会抄録",
+      "doi": "10.1093/bjd/ljag444.025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193405/",
+      "one_line": "重症アトピー性皮膚炎の6〜11歳で、デュピルマブ投与時の身長の伸びの改善が、外用ステロイド（TCS）使用量の差で説明されるかを検討した事後解析。",
+      "take_home": [
+        "ベースライン身長が30パーセンタイル未満の114人で、16週で身長パーセンタイルが5以上伸びた割合はデュピルマブ群で高かった（OR 3.74）。",
+        "TCS の累積使用量や、TCS・吸入ステロイドを使わなかった日数で調整しても、効果は保たれた（OR 3.63〜4.21）。",
+        "16週・事後解析・学会抄録という限界がある。炎症やかゆみ、睡眠の改善が成長に関わる可能性を示す仮説的なデータとして読む。"
+      ]
+    }
+  ],
+  "not_selected_this_week": [
+    {"pmid": "43186360", "reason": "フランス小児呼吸器アレルギー学会(SP2A)の6〜12歳喘息推奨（短縮版）。先週GINA 2026を扱ったため次回以降の候補"},
+    {"pmid": "43203127", "reason": "小児ゴマアレルギーの診断に関するナラティブレビュー（PAI）。定量的統合ではないため今回は見送り"},
+    {"pmid": "43198973", "reason": "スペーサーのスコーピングレビュー（ERR）。同主題のメタ解析(43181532)を優先"},
+    {"pmid": "43217660", "reason": "喘息寛解の定義に関するSR（Allergy）。小児特異性が低め"},
+    {"pmid": "43193370", "reason": "アトピー性皮膚炎の一次予防レビュー（BJD）。学会号の要約で詳細が乏しい"},
+    {"pmid": "43193382", "reason": "タピナロフ ADORING 1/2 統合解析（BJD学会抄録）。今回はAD枠を成長データに割り当て"},
+    {"pmid": "43187029", "reason": "猛暑と小児喘息の格差に関するレビュー（Ann Allergy）。ナラティブレビュー"},
+    {"pmid": "43187978", "reason": "食物アレルギーとAIのナラティブレビュー。臨床直結性が低め"}
+  ]
+}
